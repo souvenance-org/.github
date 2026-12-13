@@ -7,7 +7,7 @@ are in text files of their own. Packed, a Box is a `.mem` file: a zip that is al
 
 The repositories here read, check, make and catalogue Boxes without the app.
 
-**Try it:** [open the Apollo Box in your browser](https://sunshine-it.eu/souvenance/viewer/?box=https://raw.githubusercontent.com/souvenance-org/box-examples/develop/Apollo.mem).
+**Try it:** [open the Apollo Box in your browser](https://sunshine-it.eu/souvenance/viewer/?box=https://raw.githubusercontent.com/souvenance-org/box-examples/main/Apollo.mem).
 The Box is read in the page and is not uploaded.
 
 | Repository | What |
